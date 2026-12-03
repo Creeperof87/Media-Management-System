@@ -1,4 +1,6 @@
 
+from gui.game_gui import GameGUI  # NEW
+
 def main():
     while True:
         print("| MediaVault |")
@@ -11,6 +13,8 @@ def main():
             pass
         elif choice == "2" or choice == "2.":
             #game_menu()
+            app = GameGUI()  # NEW
+            app.mainloop()   # NEW
             pass
         elif choice == "3" or choice == "3.":
             print("Exiting Mediavault...")
