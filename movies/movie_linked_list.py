@@ -75,8 +75,17 @@ class LinkedList:
         if right is None:
             return left
         
-        if (ascending and left.movie[attribute] <= right.movie[attribute]) or \
-            (not ascending and left.movie[attribute] >= right.movie[attribute]):
+        left_value = left.movie[attribute]
+        right_value = right.movie[attribute]
+        
+        if isinstance(left_value, str):
+            left_value = left_value.casefold()
+            
+        if isinstance(right_value, str):
+            right_value = right_value.casefold()
+            
+        if (ascending and left_value <= right_value) or \
+            (not ascending and left_value >= right_value):
             result = left
             result.next = self.merge(left.next, right, attribute, ascending)
         else:
