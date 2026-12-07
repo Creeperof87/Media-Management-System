@@ -1,1 +1,2497 @@
-[{"title":"Everything Everywhere All at Once","genre":"Sci-Fi","year":2022},{"title":"Jurassic Park","genre":"Adventure","year":1993},{"title":"The Departed","genre":"Crime","year":2006},{"title":"Inception","genre":"Sci-Fi","year":2010},{"title":"Se7en","genre":"Thriller","year":1995},{"title":"The Matrix","genre":"Sci-Fi","year":1999},{"title":"Her","genre":"Drama","year":2013},{"title":"Guardians of the Galaxy","genre":"Action","year":2014},{"title":"Gone Girl","genre":"Thriller","year":2014},{"title":"Star Wars: Return of the Jedi","genre":"Sci-Fi","year":1983},{"title":"The Lego Movie","genre":"Animation","year":2014},{"title":"The Lord of the Rings: The Fellowship of the Ring","genre":"Fantasy","year":2001},{"title":"Spirited Away","genre":"Animation","year":2001},{"title":"Dune","genre":"Sci-Fi","year":2021},{"title":"Gladiator","genre":"Action","year":2000},{"title":"Frozen","genre":"Animation","year":2013},{"title":"The Babadook","genre":"Horror","year":2014},{"title":"It","genre":"Horror","year":2017},{"title":"Blade Runner 2049","genre":"Sci-Fi","year":2017},{"title":"The Hangover","genre":"Comedy","year":2009},{"title":"Shrek 2","genre":"Comedy","year":2004},{"title":"Finding Nemo","genre":"Animation","year":2003},{"title":"Titanic","genre":"Drama","year":1997},{"title":"Avengers: Endgame","genre":"Action","year":2019},{"title":"The Shape of Water","genre":"Fantasy","year":2017},{"title":"The Lord of the Rings: The Two Towers","genre":"Fantasy","year":2002},{"title":"The Godfather","genre":"Crime","year":1972},{"title":"Dunkirk","genre":"War","year":2017},{"title":"The Grand Budapest Hotel","genre":"Comedy","year":2014},{"title":"The Shawshank Redemption","genre":"Drama","year":1994},{"title":"Inside Out","genre":"Animation","year":2015},{"title":"A Quiet Place","genre":"Horror","year":2018},{"title":"Obsession","genre":"Horror","year":2026},{"title":"Mad Max: Fury Road","genre":"Action","year":2015},{"title":"Baby Driver","genre":"Action","year":2017},{"title":"1917","genre":"War","year":2019},{"title":"Jaws","genre":"Horror","year":1975},{"title":"Zodiac","genre":"Mystery","year":2007},{"title":"Iron Man","genre":"Action","year":2008},{"title":"Star Wars: A New Hope","genre":"Sci-Fi","year":1977},{"title":"Avatar","genre":"Sci-Fi","year":2009},{"title":"There Will Be Blood","genre":"Drama","year":2007},{"title":"Black Panther","genre":"Action","year":2018},{"title":"Goodfellas","genre":"Crime","year":1990},{"title":"The Silence of the Lambs","genre":"Thriller","year":1991},{"title":"Forrest Gump","genre":"Drama","year":1994},{"title":"Step Brothers","genre":"Comedy","year":2008},{"title":"The Interview","genre":"Comedy","year":2014},{"title":"The Dark Knight","genre":"Action","year":2008},{"title":"The Revenant","genre":"Drama","year":2015},{"title":"Ratatouille","genre":"Animation","year":2007},{"title":"No Country for Old Men","genre":"Thriller","year":2007},{"title":"Midsommar","genre":"Horror","year":2019},{"title":"The Conjuring","genre":"Horror","year":2013},{"title":"Saving Private Ryan","genre":"War","year":1998},{"title":"The Wolf of Wall Street","genre":"Drama","year":2013},{"title":"Up","genre":"Animation","year":2009},{"title":"Fight Club","genre":"Drama","year":1999},{"title":"La La Land","genre":"Musical","year":2016},{"title":"Toy Story 3","genre":"Animation","year":2010},{"title":"Shrek","genre":"Comedy","year":2001},{"title":"Memento","genre":"Mystery","year":2000},{"title":"Star Wars: The Empire Strikes Back","genre":"Sci-Fi","year":1980},{"title":"The Lighthouse","genre":"Horror","year":2019},{"title":"Evil Dead Rise","genre":"Horror","year":2023},{"title":"Zootopia","genre":"Animation","year":2016},{"title":"Ex Machina","genre":"Sci-Fi","year":2014},{"title":"The Lord of the Rings: The Return of the King","genre":"Fantasy","year":2003},{"title":"Interstellar","genre":"Sci-Fi","year":2014},{"title":"The Martian","genre":"Sci-Fi","year":2015},{"title":"WALL-E","genre":"Animation","year":2008},{"title":"The Godfather Part II","genre":"Crime","year":1974},{"title":"Moana","genre":"Animation","year":2016},{"title":"Moonlight","genre":"Drama","year":2016},{"title":"Lady Bird","genre":"Drama","year":2017},{"title":"Train to Busan","genre":"Horror","year":2016},{"title":"Arrival","genre":"Sci-Fi","year":2016},{"title":"Edge of Tomorrow","genre":"Sci-Fi","year":2014},{"title":"Prisoners","genre":"Thriller","year":2013},{"title":"The Social Network","genre":"Drama","year":2010},{"title":"Resident Evil","genre":"Horror","year":2026},{"title":"Barbie","genre":"Comedy","year":2023},{"title":"Dune: Part Two","genre":"Sci-Fi","year":2024},{"title":"The Prestige","genre":"Mystery","year":2006},{"title":"Pulp Fiction","genre":"Crime","year":1994},{"title":"Oppenheimer","genre":"Drama","year":2023},{"title":"Jojo Rabbit","genre":"Comedy","year":2019},{"title":"Superbad","genre":"Comedy","year":2007},{"title":"Get Out","genre":"Horror","year":2017},{"title":"The Incredibles","genre":"Animation","year":2004},{"title":"Spider-Man: No Way Home","genre":"Action","year":2021},{"title":"Backrooms","genre":"Horror","year":2026},{"title":"Parasite","genre":"Thriller","year":2019},{"title":"21 Jump Street","genre":"Comedy","year":2012},{"title":"The Avengers","genre":"Action","year":2012},{"title":"Gravity","genre":"Sci-Fi","year":2013},{"title":"Coco","genre":"Animation","year":2017},{"title":"Top Gun: Maverick","genre":"Action","year":2022},{"title":"Hereditary","genre":"Horror","year":2018},{"title":"Joker","genre":"Drama","year":2019},{"title":"Knives Out","genre":"Mystery","year":2019},{"title":"Whiplash","genre":"Drama","year":2014}]
+[
+    {
+        "title": "Everything Everywhere All at Once",
+        "genre": "Sci-Fi",
+        "year": 2022
+    },
+    {
+        "title": "Jurassic Park",
+        "genre": "Adventure",
+        "year": 1993
+    },
+    {
+        "title": "The Departed",
+        "genre": "Crime",
+        "year": 2006
+    },
+    {
+        "title": "Inception",
+        "genre": "Sci-Fi",
+        "year": 2010
+    },
+    {
+        "title": "Se7en",
+        "genre": "Thriller",
+        "year": 1995
+    },
+    {
+        "title": "The Matrix",
+        "genre": "Sci-Fi",
+        "year": 1999
+    },
+    {
+        "title": "Her",
+        "genre": "Drama",
+        "year": 2013
+    },
+    {
+        "title": "Guardians of the Galaxy",
+        "genre": "Action",
+        "year": 2014
+    },
+    {
+        "title": "Gone Girl",
+        "genre": "Thriller",
+        "year": 2014
+    },
+    {
+        "title": "Star Wars: Return of the Jedi",
+        "genre": "Sci-Fi",
+        "year": 1983
+    },
+    {
+        "title": "The Lego Movie",
+        "genre": "Animation",
+        "year": 2014
+    },
+    {
+        "title": "The Lord of the Rings: The Fellowship of the Ring",
+        "genre": "Fantasy",
+        "year": 2001
+    },
+    {
+        "title": "Spirited Away",
+        "genre": "Animation",
+        "year": 2001
+    },
+    {
+        "title": "Dune",
+        "genre": "Sci-Fi",
+        "year": 2021
+    },
+    {
+        "title": "Gladiator",
+        "genre": "Action",
+        "year": 2000
+    },
+    {
+        "title": "Frozen",
+        "genre": "Animation",
+        "year": 2013
+    },
+    {
+        "title": "The Babadook",
+        "genre": "Horror",
+        "year": 2014
+    },
+    {
+        "title": "It",
+        "genre": "Horror",
+        "year": 2017
+    },
+    {
+        "title": "Blade Runner 2049",
+        "genre": "Sci-Fi",
+        "year": 2017
+    },
+    {
+        "title": "The Hangover",
+        "genre": "Comedy",
+        "year": 2009
+    },
+    {
+        "title": "Shrek 2",
+        "genre": "Comedy",
+        "year": 2004
+    },
+    {
+        "title": "Finding Nemo",
+        "genre": "Animation",
+        "year": 2003
+    },
+    {
+        "title": "Titanic",
+        "genre": "Drama",
+        "year": 1997
+    },
+    {
+        "title": "Avengers: Endgame",
+        "genre": "Action",
+        "year": 2019
+    },
+    {
+        "title": "The Shape of Water",
+        "genre": "Fantasy",
+        "year": 2017
+    },
+    {
+        "title": "The Lord of the Rings: The Two Towers",
+        "genre": "Fantasy",
+        "year": 2002
+    },
+    {
+        "title": "The Godfather",
+        "genre": "Crime",
+        "year": 1972
+    },
+    {
+        "title": "Dunkirk",
+        "genre": "War",
+        "year": 2017
+    },
+    {
+        "title": "The Grand Budapest Hotel",
+        "genre": "Comedy",
+        "year": 2014
+    },
+    {
+        "title": "The Shawshank Redemption",
+        "genre": "Drama",
+        "year": 1994
+    },
+    {
+        "title": "Inside Out",
+        "genre": "Animation",
+        "year": 2015
+    },
+    {
+        "title": "A Quiet Place",
+        "genre": "Horror",
+        "year": 2018
+    },
+    {
+        "title": "Obsession",
+        "genre": "Horror",
+        "year": 2026
+    },
+    {
+        "title": "Mad Max: Fury Road",
+        "genre": "Action",
+        "year": 2015
+    },
+    {
+        "title": "Baby Driver",
+        "genre": "Action",
+        "year": 2017
+    },
+    {
+        "title": "1917",
+        "genre": "War",
+        "year": 2019
+    },
+    {
+        "title": "Jaws",
+        "genre": "Horror",
+        "year": 1975
+    },
+    {
+        "title": "Zodiac",
+        "genre": "Mystery",
+        "year": 2007
+    },
+    {
+        "title": "Iron Man",
+        "genre": "Action",
+        "year": 2008
+    },
+    {
+        "title": "Star Wars: A New Hope",
+        "genre": "Sci-Fi",
+        "year": 1977
+    },
+    {
+        "title": "Avatar",
+        "genre": "Sci-Fi",
+        "year": 2009
+    },
+    {
+        "title": "There Will Be Blood",
+        "genre": "Drama",
+        "year": 2007
+    },
+    {
+        "title": "Black Panther",
+        "genre": "Action",
+        "year": 2018
+    },
+    {
+        "title": "Goodfellas",
+        "genre": "Crime",
+        "year": 1990
+    },
+    {
+        "title": "The Silence of the Lambs",
+        "genre": "Thriller",
+        "year": 1991
+    },
+    {
+        "title": "Forrest Gump",
+        "genre": "Drama",
+        "year": 1994
+    },
+    {
+        "title": "Step Brothers",
+        "genre": "Comedy",
+        "year": 2008
+    },
+    {
+        "title": "The Interview",
+        "genre": "Comedy",
+        "year": 2014
+    },
+    {
+        "title": "The Dark Knight",
+        "genre": "Action",
+        "year": 2008
+    },
+    {
+        "title": "The Revenant",
+        "genre": "Drama",
+        "year": 2015
+    },
+    {
+        "title": "Ratatouille",
+        "genre": "Animation",
+        "year": 2007
+    },
+    {
+        "title": "No Country for Old Men",
+        "genre": "Thriller",
+        "year": 2007
+    },
+    {
+        "title": "Midsommar",
+        "genre": "Horror",
+        "year": 2019
+    },
+    {
+        "title": "The Conjuring",
+        "genre": "Horror",
+        "year": 2013
+    },
+    {
+        "title": "Saving Private Ryan",
+        "genre": "War",
+        "year": 1998
+    },
+    {
+        "title": "The Wolf of Wall Street",
+        "genre": "Drama",
+        "year": 2013
+    },
+    {
+        "title": "Up",
+        "genre": "Animation",
+        "year": 2009
+    },
+    {
+        "title": "Fight Club",
+        "genre": "Drama",
+        "year": 1999
+    },
+    {
+        "title": "La La Land",
+        "genre": "Musical",
+        "year": 2016
+    },
+    {
+        "title": "Toy Story 3",
+        "genre": "Animation",
+        "year": 2010
+    },
+    {
+        "title": "Shrek",
+        "genre": "Comedy",
+        "year": 2001
+    },
+    {
+        "title": "Memento",
+        "genre": "Mystery",
+        "year": 2000
+    },
+    {
+        "title": "Star Wars: The Empire Strikes Back",
+        "genre": "Sci-Fi",
+        "year": 1980
+    },
+    {
+        "title": "The Lighthouse",
+        "genre": "Horror",
+        "year": 2019
+    },
+    {
+        "title": "Evil Dead Rise",
+        "genre": "Horror",
+        "year": 2023
+    },
+    {
+        "title": "Zootopia",
+        "genre": "Animation",
+        "year": 2016
+    },
+    {
+        "title": "Ex Machina",
+        "genre": "Sci-Fi",
+        "year": 2014
+    },
+    {
+        "title": "The Lord of the Rings: The Return of the King",
+        "genre": "Fantasy",
+        "year": 2003
+    },
+    {
+        "title": "Interstellar",
+        "genre": "Sci-Fi",
+        "year": 2014
+    },
+    {
+        "title": "The Martian",
+        "genre": "Sci-Fi",
+        "year": 2015
+    },
+    {
+        "title": "WALL-E",
+        "genre": "Animation",
+        "year": 2008
+    },
+    {
+        "title": "The Godfather Part II",
+        "genre": "Crime",
+        "year": 1974
+    },
+    {
+        "title": "Moana",
+        "genre": "Animation",
+        "year": 2016
+    },
+    {
+        "title": "Moonlight",
+        "genre": "Drama",
+        "year": 2016
+    },
+    {
+        "title": "Lady Bird",
+        "genre": "Drama",
+        "year": 2017
+    },
+    {
+        "title": "Train to Busan",
+        "genre": "Horror",
+        "year": 2016
+    },
+    {
+        "title": "Arrival",
+        "genre": "Sci-Fi",
+        "year": 2016
+    },
+    {
+        "title": "Edge of Tomorrow",
+        "genre": "Sci-Fi",
+        "year": 2014
+    },
+    {
+        "title": "Prisoners",
+        "genre": "Thriller",
+        "year": 2013
+    },
+    {
+        "title": "The Social Network",
+        "genre": "Drama",
+        "year": 2010
+    },
+    {
+        "title": "Resident Evil",
+        "genre": "Horror",
+        "year": 2026
+    },
+    {
+        "title": "Barbie",
+        "genre": "Comedy",
+        "year": 2023
+    },
+    {
+        "title": "Dune: Part Two",
+        "genre": "Sci-Fi",
+        "year": 2024
+    },
+    {
+        "title": "The Prestige",
+        "genre": "Mystery",
+        "year": 2006
+    },
+    {
+        "title": "Pulp Fiction",
+        "genre": "Crime",
+        "year": 1994
+    },
+    {
+        "title": "Oppenheimer",
+        "genre": "Drama",
+        "year": 2023
+    },
+    {
+        "title": "Jojo Rabbit",
+        "genre": "Comedy",
+        "year": 2019
+    },
+    {
+        "title": "Superbad",
+        "genre": "Comedy",
+        "year": 2007
+    },
+    {
+        "title": "Get Out",
+        "genre": "Horror",
+        "year": 2017
+    },
+    {
+        "title": "The Incredibles",
+        "genre": "Animation",
+        "year": 2004
+    },
+    {
+        "title": "Spider-Man: No Way Home",
+        "genre": "Action",
+        "year": 2021
+    },
+    {
+        "title": "Backrooms",
+        "genre": "Horror",
+        "year": 2026
+    },
+    {
+        "title": "Parasite",
+        "genre": "Thriller",
+        "year": 2019
+    },
+    {
+        "title": "21 Jump Street",
+        "genre": "Comedy",
+        "year": 2012
+    },
+    {
+        "title": "The Avengers",
+        "genre": "Action",
+        "year": 2012
+    },
+    {
+        "title": "Gravity",
+        "genre": "Sci-Fi",
+        "year": 2013
+    },
+    {
+        "title": "Coco",
+        "genre": "Animation",
+        "year": 2017
+    },
+    {
+        "title": "Top Gun: Maverick",
+        "genre": "Action",
+        "year": 2022
+    },
+    {
+        "title": "Hereditary",
+        "genre": "Horror",
+        "year": 2018
+    },
+    {
+        "title": "Joker",
+        "genre": "Drama",
+        "year": 2019
+    },
+    {
+        "title": "Knives Out",
+        "genre": "Mystery",
+        "year": 2019
+    },
+    {
+        "title": "Whiplash",
+        "genre": "Drama",
+        "year": 2014
+    },
+    {
+        "title": "Mission: Impossible - Dead Reckoning Part One",
+        "genre": "Action",
+        "year": 2023
+    },
+    {
+        "title": "Indiana Jones and the Dial of Destiny",
+        "genre": "Adventure",
+        "year": 2023
+    },
+    {
+        "title": "Turning Red",
+        "genre": "Animation",
+        "year": 2022
+    },
+    {
+        "title": "Palm Springs",
+        "genre": "Comedy",
+        "year": 2020
+    },
+    {
+        "title": "The Bikeriders",
+        "genre": "Crime",
+        "year": 2023
+    },
+    {
+        "title": "Minari",
+        "genre": "Drama",
+        "year": 2020
+    },
+    {
+        "title": "The Green Knight",
+        "genre": "Fantasy",
+        "year": 2021
+    },
+    {
+        "title": "Host",
+        "genre": "Horror",
+        "year": 2020
+    },
+    {
+        "title": "In the Heights",
+        "genre": "Musical",
+        "year": 2021
+    },
+    {
+        "title": "The Kid Detective",
+        "genre": "Mystery",
+        "year": 2020
+    },
+    {
+        "title": "The Photograph",
+        "genre": "Romance",
+        "year": 2020
+    },
+    {
+        "title": "Jurassic World Rebirth",
+        "genre": "Sci-Fi",
+        "year": 2025
+    },
+    {
+        "title": "The Night House",
+        "genre": "Thriller",
+        "year": 2020
+    },
+    {
+        "title": "The Covenant",
+        "genre": "War",
+        "year": 2023
+    },
+    {
+        "title": "The Power of the Dog",
+        "genre": "Western",
+        "year": 2021
+    },
+    {
+        "title": "My Octopus Teacher",
+        "genre": "Documentary",
+        "year": 2020
+    },
+    {
+        "title": "King Richard",
+        "genre": "Sport",
+        "year": 2021
+    },
+    {
+        "title": "Mission: Impossible - Fallout",
+        "genre": "Action",
+        "year": 2018
+    },
+    {
+        "title": "Jumanji: Welcome to the Jungle",
+        "genre": "Adventure",
+        "year": 2017
+    },
+    {
+        "title": "Toy Story 4",
+        "genre": "Animation",
+        "year": 2019
+    },
+    {
+        "title": "The Nice Guys",
+        "genre": "Comedy",
+        "year": 2016
+    },
+    {
+        "title": "Sicario",
+        "genre": "Crime",
+        "year": 2015
+    },
+    {
+        "title": "Room",
+        "genre": "Drama",
+        "year": 2015
+    },
+    {
+        "title": "The Boy and the Beast",
+        "genre": "Fantasy",
+        "year": 2015
+    },
+    {
+        "title": "The Witch",
+        "genre": "Horror",
+        "year": 2015
+    },
+    {
+        "title": "The Greatest Showman",
+        "genre": "Musical",
+        "year": 2017
+    },
+    {
+        "title": "Searching",
+        "genre": "Mystery",
+        "year": 2018
+    },
+    {
+        "title": "Brooklyn",
+        "genre": "Romance",
+        "year": 2015
+    },
+    {
+        "title": "The Lobster",
+        "genre": "Sci-Fi",
+        "year": 2015
+    },
+    {
+        "title": "Green Room",
+        "genre": "Thriller",
+        "year": 2015
+    },
+    {
+        "title": "Hacksaw Ridge",
+        "genre": "War",
+        "year": 2016
+    },
+    {
+        "title": "The Hateful Eight",
+        "genre": "Western",
+        "year": 2015
+    },
+    {
+        "title": "Amy",
+        "genre": "Documentary",
+        "year": 2015
+    },
+    {
+        "title": "Creed",
+        "genre": "Sport",
+        "year": 2015
+    },
+    {
+        "title": "The Bourne Identity",
+        "genre": "Action",
+        "year": 2002
+    },
+    {
+        "title": "Indiana Jones and the Kingdom of the Crystal Skull",
+        "genre": "Adventure",
+        "year": 2008
+    },
+    {
+        "title": "Monsters, Inc.",
+        "genre": "Animation",
+        "year": 2001
+    },
+    {
+        "title": "Meet the Parents",
+        "genre": "Comedy",
+        "year": 2000
+    },
+    {
+        "title": "Snatch",
+        "genre": "Crime",
+        "year": 2000
+    },
+    {
+        "title": "Requiem for a Dream",
+        "genre": "Drama",
+        "year": 2000
+    },
+    {
+        "title": "Harry Potter and the Sorcerer's Stone",
+        "genre": "Fantasy",
+        "year": 2001
+    },
+    {
+        "title": "28 Days Later",
+        "genre": "Horror",
+        "year": 2002
+    },
+    {
+        "title": "Moulin Rouge!",
+        "genre": "Musical",
+        "year": 2001
+    },
+    {
+        "title": "Mulholland Drive",
+        "genre": "Mystery",
+        "year": 2001
+    },
+    {
+        "title": "Love Actually",
+        "genre": "Romance",
+        "year": 2003
+    },
+    {
+        "title": "The Matrix Reloaded",
+        "genre": "Sci-Fi",
+        "year": 2003
+    },
+    {
+        "title": "Panic Room",
+        "genre": "Thriller",
+        "year": 2002
+    },
+    {
+        "title": "Black Hawk Down",
+        "genre": "War",
+        "year": 2001
+    },
+    {
+        "title": "Open Range",
+        "genre": "Western",
+        "year": 2003
+    },
+    {
+        "title": "Bowling for Columbine",
+        "genre": "Documentary",
+        "year": 2002
+    },
+    {
+        "title": "Remember the Titans",
+        "genre": "Sport",
+        "year": 2000
+    },
+    {
+        "title": "Die Hard",
+        "genre": "Action",
+        "year": 1988
+    },
+    {
+        "title": "Raiders of the Lost Ark",
+        "genre": "Adventure",
+        "year": 1981
+    },
+    {
+        "title": "Toy Story",
+        "genre": "Animation",
+        "year": 1995
+    },
+    {
+        "title": "Airplane!",
+        "genre": "Comedy",
+        "year": 1980
+    },
+    {
+        "title": "Scarface",
+        "genre": "Crime",
+        "year": 1983
+    },
+    {
+        "title": "Raging Bull",
+        "genre": "Drama",
+        "year": 1980
+    },
+    {
+        "title": "The Dark Crystal",
+        "genre": "Fantasy",
+        "year": 1982
+    },
+    {
+        "title": "The Shining",
+        "genre": "Horror",
+        "year": 1980
+    },
+    {
+        "title": "Fame",
+        "genre": "Musical",
+        "year": 1980
+    },
+    {
+        "title": "The Name of the Rose",
+        "genre": "Mystery",
+        "year": 1986
+    },
+    {
+        "title": "An Officer and a Gentleman",
+        "genre": "Romance",
+        "year": 1982
+    },
+    {
+        "title": "Blade Runner",
+        "genre": "Sci-Fi",
+        "year": 1982
+    },
+    {
+        "title": "Blow Out",
+        "genre": "Thriller",
+        "year": 1981
+    },
+    {
+        "title": "Das Boot",
+        "genre": "War",
+        "year": 1981
+    },
+    {
+        "title": "Unforgiven",
+        "genre": "Western",
+        "year": 1992
+    },
+    {
+        "title": "Koyaanisqatsi",
+        "genre": "Documentary",
+        "year": 1982
+    },
+    {
+        "title": "The Karate Kid",
+        "genre": "Sport",
+        "year": 1984
+    },
+    {
+        "title": "Enter the Dragon",
+        "genre": "Action",
+        "year": 1973
+    },
+    {
+        "title": "Jurassic World Dominion",
+        "genre": "Adventure",
+        "year": 2022
+    },
+    {
+        "title": "Luca",
+        "genre": "Animation",
+        "year": 2021
+    },
+    {
+        "title": "Some Like It Hot",
+        "genre": "Comedy",
+        "year": 1959
+    },
+    {
+        "title": "The Maltese Falcon",
+        "genre": "Crime",
+        "year": 1941
+    },
+    {
+        "title": "Citizen Kane",
+        "genre": "Drama",
+        "year": 1941
+    },
+    {
+        "title": "The Wizard of Oz",
+        "genre": "Fantasy",
+        "year": 1939
+    },
+    {
+        "title": "Nosferatu",
+        "genre": "Horror",
+        "year": 1922
+    },
+    {
+        "title": "Singin' in the Rain",
+        "genre": "Musical",
+        "year": 1952
+    },
+    {
+        "title": "Rear Window",
+        "genre": "Mystery",
+        "year": 1954
+    },
+    {
+        "title": "Brief Encounter",
+        "genre": "Romance",
+        "year": 1945
+    },
+    {
+        "title": "Metropolis",
+        "genre": "Sci-Fi",
+        "year": 1927
+    },
+    {
+        "title": "M",
+        "genre": "Thriller",
+        "year": 1931
+    },
+    {
+        "title": "All Quiet on the Western Front",
+        "genre": "War",
+        "year": 1930
+    },
+    {
+        "title": "Stagecoach",
+        "genre": "Western",
+        "year": 1939
+    },
+    {
+        "title": "Man with a Movie Camera",
+        "genre": "Documentary",
+        "year": 1929
+    },
+    {
+        "title": "The Pride of the Yankees",
+        "genre": "Sport",
+        "year": 1942
+    },
+    {
+        "title": "John Wick: Chapter 4",
+        "genre": "Action",
+        "year": 2023
+    },
+    {
+        "title": "The Northman",
+        "genre": "Adventure",
+        "year": 2022
+    },
+    {
+        "title": "Soul",
+        "genre": "Animation",
+        "year": 2020
+    },
+    {
+        "title": "The Menu",
+        "genre": "Comedy",
+        "year": 2022
+    },
+    {
+        "title": "Anatomy of a Fall",
+        "genre": "Crime",
+        "year": 2023
+    },
+    {
+        "title": "Nomadland",
+        "genre": "Drama",
+        "year": 2020
+    },
+    {
+        "title": "Dungeons & Dragons: Honor Among Thieves",
+        "genre": "Fantasy",
+        "year": 2023
+    },
+    {
+        "title": "Malignant",
+        "genre": "Horror",
+        "year": 2021
+    },
+    {
+        "title": "Tick, Tick... Boom!",
+        "genre": "Musical",
+        "year": 2021
+    },
+    {
+        "title": "The Pale Blue Eye",
+        "genre": "Mystery",
+        "year": 2022
+    },
+    {
+        "title": "Rye Lane",
+        "genre": "Romance",
+        "year": 2023
+    },
+    {
+        "title": "Tenet",
+        "genre": "Sci-Fi",
+        "year": 2020
+    },
+    {
+        "title": "The Stranger",
+        "genre": "Thriller",
+        "year": 2022
+    },
+    {
+        "title": "The Ministry of Ungentlemanly Warfare",
+        "genre": "War",
+        "year": 2024
+    },
+    {
+        "title": "The Harder They Fall",
+        "genre": "Western",
+        "year": 2021
+    },
+    {
+        "title": "Summer of Soul",
+        "genre": "Documentary",
+        "year": 2021
+    },
+    {
+        "title": "Air",
+        "genre": "Sport",
+        "year": 2023
+    },
+    {
+        "title": "John Wick: Chapter 2",
+        "genre": "Action",
+        "year": 2017
+    },
+    {
+        "title": "The Jungle Book",
+        "genre": "Adventure",
+        "year": 2016
+    },
+    {
+        "title": "Cars 3",
+        "genre": "Animation",
+        "year": 2017
+    },
+    {
+        "title": "The Death of Stalin",
+        "genre": "Comedy",
+        "year": 2017
+    },
+    {
+        "title": "Hell or High Water",
+        "genre": "Crime",
+        "year": 2016
+    },
+    {
+        "title": "Manchester by the Sea",
+        "genre": "Drama",
+        "year": 2016
+    },
+    {
+        "title": "A Monster Calls",
+        "genre": "Fantasy",
+        "year": 2016
+    },
+    {
+        "title": "Don't Breathe",
+        "genre": "Horror",
+        "year": 2016
+    },
+    {
+        "title": "A Star Is Born",
+        "genre": "Musical",
+        "year": 2018
+    },
+    {
+        "title": "The Handmaiden",
+        "genre": "Mystery",
+        "year": 2016
+    },
+    {
+        "title": "Carol",
+        "genre": "Romance",
+        "year": 2015
+    },
+    {
+        "title": "Annihilation",
+        "genre": "Sci-Fi",
+        "year": 2018
+    },
+    {
+        "title": "10 Cloverfield Lane",
+        "genre": "Thriller",
+        "year": 2016
+    },
+    {
+        "title": "Darkest Hour",
+        "genre": "War",
+        "year": 2017
+    },
+    {
+        "title": "The Ballad of Buster Scruggs",
+        "genre": "Western",
+        "year": 2018
+    },
+    {
+        "title": "I Am Not Your Negro",
+        "genre": "Documentary",
+        "year": 2016
+    },
+    {
+        "title": "I, Tonya",
+        "genre": "Sport",
+        "year": 2017
+    },
+    {
+        "title": "The Bourne Supremacy",
+        "genre": "Action",
+        "year": 2004
+    },
+    {
+        "title": "The Mummy Returns",
+        "genre": "Adventure",
+        "year": 2001
+    },
+    {
+        "title": "Monsters University",
+        "genre": "Animation",
+        "year": 2013
+    },
+    {
+        "title": "Legally Blonde",
+        "genre": "Comedy",
+        "year": 2001
+    },
+    {
+        "title": "City of God",
+        "genre": "Crime",
+        "year": 2002
+    },
+    {
+        "title": "Almost Famous",
+        "genre": "Drama",
+        "year": 2000
+    },
+    {
+        "title": "Harry Potter and the Chamber of Secrets",
+        "genre": "Fantasy",
+        "year": 2002
+    },
+    {
+        "title": "The Ring",
+        "genre": "Horror",
+        "year": 2002
+    },
+    {
+        "title": "Chicago",
+        "genre": "Musical",
+        "year": 2002
+    },
+    {
+        "title": "The Others",
+        "genre": "Mystery",
+        "year": 2001
+    },
+    {
+        "title": "Before Sunset",
+        "genre": "Romance",
+        "year": 2004
+    },
+    {
+        "title": "The Matrix Revolutions",
+        "genre": "Sci-Fi",
+        "year": 2003
+    },
+    {
+        "title": "The Constant Gardener",
+        "genre": "Thriller",
+        "year": 2005
+    },
+    {
+        "title": "Enemy at the Gates",
+        "genre": "War",
+        "year": 2001
+    },
+    {
+        "title": "3:10 to Yuma",
+        "genre": "Western",
+        "year": 2007
+    },
+    {
+        "title": "The Fog of War",
+        "genre": "Documentary",
+        "year": 2003
+    },
+    {
+        "title": "Bend It Like Beckham",
+        "genre": "Sport",
+        "year": 2002
+    },
+    {
+        "title": "Lethal Weapon",
+        "genre": "Action",
+        "year": 1987
+    },
+    {
+        "title": "Indiana Jones and the Temple of Doom",
+        "genre": "Adventure",
+        "year": 1984
+    },
+    {
+        "title": "Toy Story 2",
+        "genre": "Animation",
+        "year": 1999
+    },
+    {
+        "title": "The Blues Brothers",
+        "genre": "Comedy",
+        "year": 1980
+    },
+    {
+        "title": "Once Upon a Time in America",
+        "genre": "Crime",
+        "year": 1984
+    },
+    {
+        "title": "Ordinary People",
+        "genre": "Drama",
+        "year": 1980
+    },
+    {
+        "title": "Labyrinth",
+        "genre": "Fantasy",
+        "year": 1986
+    },
+    {
+        "title": "The Evil Dead",
+        "genre": "Horror",
+        "year": 1981
+    },
+    {
+        "title": "Little Shop of Horrors",
+        "genre": "Musical",
+        "year": 1986
+    },
+    {
+        "title": "The Vanishing",
+        "genre": "Mystery",
+        "year": 1988
+    },
+    {
+        "title": "Dirty Dancing",
+        "genre": "Romance",
+        "year": 1987
+    },
+    {
+        "title": "E.T. the Extra-Terrestrial",
+        "genre": "Sci-Fi",
+        "year": 1982
+    },
+    {
+        "title": "Fatal Attraction",
+        "genre": "Thriller",
+        "year": 1987
+    },
+    {
+        "title": "Platoon",
+        "genre": "War",
+        "year": 1986
+    },
+    {
+        "title": "Tombstone",
+        "genre": "Western",
+        "year": 1993
+    },
+    {
+        "title": "The Thin Blue Line",
+        "genre": "Documentary",
+        "year": 1988
+    },
+    {
+        "title": "Hoosiers",
+        "genre": "Sport",
+        "year": 1986
+    },
+    {
+        "title": "RRR",
+        "genre": "Action",
+        "year": 2022
+    },
+    {
+        "title": "The Lost City",
+        "genre": "Adventure",
+        "year": 2022
+    },
+    {
+        "title": "Onward",
+        "genre": "Animation",
+        "year": 2020
+    },
+    {
+        "title": "The Apartment",
+        "genre": "Comedy",
+        "year": 1960
+    },
+    {
+        "title": "Double Indemnity",
+        "genre": "Crime",
+        "year": 1944
+    },
+    {
+        "title": "Casablanca",
+        "genre": "Drama",
+        "year": 1942
+    },
+    {
+        "title": "It's a Wonderful Life",
+        "genre": "Fantasy",
+        "year": 1946
+    },
+    {
+        "title": "Frankenstein",
+        "genre": "Horror",
+        "year": 1931
+    },
+    {
+        "title": "West Side Story",
+        "genre": "Musical",
+        "year": 1961
+    },
+    {
+        "title": "Vertigo",
+        "genre": "Mystery",
+        "year": 1958
+    },
+    {
+        "title": "Roman Holiday",
+        "genre": "Romance",
+        "year": 1953
+    },
+    {
+        "title": "The Day the Earth Stood Still",
+        "genre": "Sci-Fi",
+        "year": 1951
+    },
+    {
+        "title": "The Night of the Hunter",
+        "genre": "Thriller",
+        "year": 1955
+    },
+    {
+        "title": "The Great Dictator",
+        "genre": "War",
+        "year": 1940
+    },
+    {
+        "title": "High Noon",
+        "genre": "Western",
+        "year": 1952
+    },
+    {
+        "title": "Night and Fog",
+        "genre": "Documentary",
+        "year": 1956
+    },
+    {
+        "title": "The Hustler",
+        "genre": "Sport",
+        "year": 1961
+    },
+    {
+        "title": "The Batman",
+        "genre": "Action",
+        "year": 2022
+    },
+    {
+        "title": "The Wild Robot",
+        "genre": "Adventure",
+        "year": 2024
+    },
+    {
+        "title": "Elemental",
+        "genre": "Animation",
+        "year": 2023
+    },
+    {
+        "title": "Bottoms",
+        "genre": "Comedy",
+        "year": 2023
+    },
+    {
+        "title": "The Last Stop in Yuma County",
+        "genre": "Crime",
+        "year": 2023
+    },
+    {
+        "title": "The Father",
+        "genre": "Drama",
+        "year": 2020
+    },
+    {
+        "title": "Wonka",
+        "genre": "Fantasy",
+        "year": 2023
+    },
+    {
+        "title": "X",
+        "genre": "Horror",
+        "year": 2022
+    },
+    {
+        "title": "Matilda the Musical",
+        "genre": "Musical",
+        "year": 2022
+    },
+    {
+        "title": "Glass Onion: A Knives Out Mystery",
+        "genre": "Mystery",
+        "year": 2022
+    },
+    {
+        "title": "Anyone but You",
+        "genre": "Romance",
+        "year": 2023
+    },
+    {
+        "title": "The Creator",
+        "genre": "Sci-Fi",
+        "year": 2023
+    },
+    {
+        "title": "Emily the Criminal",
+        "genre": "Thriller",
+        "year": 2022
+    },
+    {
+        "title": "The Six Triple Eight",
+        "genre": "War",
+        "year": 2024
+    },
+    {
+        "title": "The Sisters Brothers",
+        "genre": "Western",
+        "year": 2018
+    },
+    {
+        "title": "Fire of Love",
+        "genre": "Documentary",
+        "year": 2022
+    },
+    {
+        "title": "Gran Turismo",
+        "genre": "Sport",
+        "year": 2023
+    },
+    {
+        "title": "John Wick: Chapter 3 - Parabellum",
+        "genre": "Action",
+        "year": 2019
+    },
+    {
+        "title": "Kong: Skull Island",
+        "genre": "Adventure",
+        "year": 2017
+    },
+    {
+        "title": "The Incredibles 2",
+        "genre": "Animation",
+        "year": 2018
+    },
+    {
+        "title": "Game Night",
+        "genre": "Comedy",
+        "year": 2018
+    },
+    {
+        "title": "The Irishman",
+        "genre": "Crime",
+        "year": 2019
+    },
+    {
+        "title": "Hidden Figures",
+        "genre": "Drama",
+        "year": 2016
+    },
+    {
+        "title": "The Shape of Voice",
+        "genre": "Fantasy",
+        "year": 2016
+    },
+    {
+        "title": "The Wailing",
+        "genre": "Horror",
+        "year": 2016
+    },
+    {
+        "title": "The Phantom of the Opera",
+        "genre": "Musical",
+        "year": 2004
+    },
+    {
+        "title": "The Invisible Guest",
+        "genre": "Mystery",
+        "year": 2016
+    },
+    {
+        "title": "The Big Sick",
+        "genre": "Romance",
+        "year": 2017
+    },
+    {
+        "title": "Upgrade",
+        "genre": "Sci-Fi",
+        "year": 2018
+    },
+    {
+        "title": "The Invitation",
+        "genre": "Thriller",
+        "year": 2015
+    },
+    {
+        "title": "Letters from Iwo Jima",
+        "genre": "War",
+        "year": 2006
+    },
+    {
+        "title": "The Assassination of Jesse James by the Coward Robert Ford",
+        "genre": "Western",
+        "year": 2007
+    },
+    {
+        "title": "13th",
+        "genre": "Documentary",
+        "year": 2016
+    },
+    {
+        "title": "Ford v Ferrari",
+        "genre": "Sport",
+        "year": 2019
+    },
+    {
+        "title": "The Bourne Ultimatum",
+        "genre": "Action",
+        "year": 2007
+    },
+    {
+        "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+        "genre": "Adventure",
+        "year": 2003
+    },
+    {
+        "title": "Cars",
+        "genre": "Animation",
+        "year": 2006
+    },
+    {
+        "title": "Zoolander",
+        "genre": "Comedy",
+        "year": 2001
+    },
+    {
+        "title": "Infernal Affairs",
+        "genre": "Crime",
+        "year": 2002
+    },
+    {
+        "title": "Amores Perros",
+        "genre": "Drama",
+        "year": 2000
+    },
+    {
+        "title": "Harry Potter and the Prisoner of Azkaban",
+        "genre": "Fantasy",
+        "year": 2004
+    },
+    {
+        "title": "The Descent",
+        "genre": "Horror",
+        "year": 2005
+    },
+    {
+        "title": "Dreamgirls",
+        "genre": "Musical",
+        "year": 2006
+    },
+    {
+        "title": "Identity",
+        "genre": "Mystery",
+        "year": 2003
+    },
+    {
+        "title": "The Notebook",
+        "genre": "Romance",
+        "year": 2004
+    },
+    {
+        "title": "Children of Men",
+        "genre": "Sci-Fi",
+        "year": 2006
+    },
+    {
+        "title": "The Hurt Locker",
+        "genre": "Thriller",
+        "year": 2008
+    },
+    {
+        "title": "Flags of Our Fathers",
+        "genre": "War",
+        "year": 2006
+    },
+    {
+        "title": "Django Unchained",
+        "genre": "Western",
+        "year": 2012
+    },
+    {
+        "title": "March of the Penguins",
+        "genre": "Documentary",
+        "year": 2005
+    },
+    {
+        "title": "Friday Night Lights",
+        "genre": "Sport",
+        "year": 2004
+    },
+    {
+        "title": "Speed",
+        "genre": "Action",
+        "year": 1994
+    },
+    {
+        "title": "Indiana Jones and the Last Crusade",
+        "genre": "Adventure",
+        "year": 1989
+    },
+    {
+        "title": "A Bug's Life",
+        "genre": "Animation",
+        "year": 1998
+    },
+    {
+        "title": "Caddyshack",
+        "genre": "Comedy",
+        "year": 1980
+    },
+    {
+        "title": "Blood Simple",
+        "genre": "Crime",
+        "year": 1984
+    },
+    {
+        "title": "Terms of Endearment",
+        "genre": "Drama",
+        "year": 1983
+    },
+    {
+        "title": "Edward Scissorhands",
+        "genre": "Fantasy",
+        "year": 1990
+    },
+    {
+        "title": "An American Werewolf in London",
+        "genre": "Horror",
+        "year": 1981
+    },
+    {
+        "title": "The Sound of Music",
+        "genre": "Musical",
+        "year": 1965
+    },
+    {
+        "title": "The Usual Suspects",
+        "genre": "Mystery",
+        "year": 1995
+    },
+    {
+        "title": "Moonstruck",
+        "genre": "Romance",
+        "year": 1987
+    },
+    {
+        "title": "Tron",
+        "genre": "Sci-Fi",
+        "year": 1982
+    },
+    {
+        "title": "The Hunt for Red October",
+        "genre": "Thriller",
+        "year": 1990
+    },
+    {
+        "title": "Full Metal Jacket",
+        "genre": "War",
+        "year": 1987
+    },
+    {
+        "title": "Dead Man",
+        "genre": "Western",
+        "year": 1995
+    },
+    {
+        "title": "Hoop Dreams",
+        "genre": "Documentary",
+        "year": 1994
+    },
+    {
+        "title": "Field of Dreams",
+        "genre": "Sport",
+        "year": 1989
+    },
+    {
+        "title": "The Suicide Squad",
+        "genre": "Action",
+        "year": 2021
+    },
+    {
+        "title": "Jurassic World",
+        "genre": "Adventure",
+        "year": 2015
+    },
+    {
+        "title": "Inside Out 2",
+        "genre": "Animation",
+        "year": 2024
+    },
+    {
+        "title": "Dr. Strangelove",
+        "genre": "Comedy",
+        "year": 1964
+    },
+    {
+        "title": "The Third Man",
+        "genre": "Crime",
+        "year": 1949
+    },
+    {
+        "title": "Bicycle Thieves",
+        "genre": "Drama",
+        "year": 1948
+    },
+    {
+        "title": "The Seventh Seal",
+        "genre": "Fantasy",
+        "year": 1957
+    },
+    {
+        "title": "Dracula",
+        "genre": "Horror",
+        "year": 1931
+    },
+    {
+        "title": "The Umbrellas of Cherbourg",
+        "genre": "Musical",
+        "year": 1964
+    },
+    {
+        "title": "North by Northwest",
+        "genre": "Mystery",
+        "year": 1959
+    },
+    {
+        "title": "An Affair to Remember",
+        "genre": "Romance",
+        "year": 1957
+    },
+    {
+        "title": "Forbidden Planet",
+        "genre": "Sci-Fi",
+        "year": 1956
+    },
+    {
+        "title": "The Manchurian Candidate",
+        "genre": "Thriller",
+        "year": 1962
+    },
+    {
+        "title": "Paths of Glory",
+        "genre": "War",
+        "year": 1957
+    },
+    {
+        "title": "Shane",
+        "genre": "Western",
+        "year": 1953
+    },
+    {
+        "title": "Salesman",
+        "genre": "Documentary",
+        "year": 1969
+    },
+    {
+        "title": "The Bad News Bears",
+        "genre": "Sport",
+        "year": 1976
+    },
+    {
+        "title": "Deadpool & Wolverine",
+        "genre": "Action",
+        "year": 2024
+    },
+    {
+        "title": "Jurassic World: Fallen Kingdom",
+        "genre": "Adventure",
+        "year": 2018
+    },
+    {
+        "title": "Encanto",
+        "genre": "Animation",
+        "year": 2021
+    },
+    {
+        "title": "American Fiction",
+        "genre": "Comedy",
+        "year": 2023
+    },
+    {
+        "title": "The Gentlemen",
+        "genre": "Crime",
+        "year": 2019
+    },
+    {
+        "title": "The Worst Person in the World",
+        "genre": "Drama",
+        "year": 2021
+    },
+    {
+        "title": "Wicked",
+        "genre": "Fantasy",
+        "year": 2024
+    },
+    {
+        "title": "Pearl",
+        "genre": "Horror",
+        "year": 2022
+    },
+    {
+        "title": "Emilia P\u00e9rez",
+        "genre": "Musical",
+        "year": 2024
+    },
+    {
+        "title": "Decision to Leave",
+        "genre": "Mystery",
+        "year": 2022
+    },
+    {
+        "title": "We Live in Time",
+        "genre": "Romance",
+        "year": 2024
+    },
+    {
+        "title": "Godzilla Minus One",
+        "genre": "Sci-Fi",
+        "year": 2023
+    },
+    {
+        "title": "Rebel Ridge",
+        "genre": "Thriller",
+        "year": 2024
+    },
+    {
+        "title": "The Boy in the Striped Pyjamas",
+        "genre": "War",
+        "year": 2008
+    },
+    {
+        "title": "The Salvation",
+        "genre": "Western",
+        "year": 2014
+    },
+    {
+        "title": "20 Days in Mariupol",
+        "genre": "Documentary",
+        "year": 2023
+    },
+    {
+        "title": "The Boys in the Boat",
+        "genre": "Sport",
+        "year": 2023
+    },
+    {
+        "title": "Spider-Man: Homecoming",
+        "genre": "Action",
+        "year": 2017
+    },
+    {
+        "title": "The Peanut Butter Falcon",
+        "genre": "Adventure",
+        "year": 2019
+    },
+    {
+        "title": "Finding Dory",
+        "genre": "Animation",
+        "year": 2016
+    },
+    {
+        "title": "Booksmart",
+        "genre": "Comedy",
+        "year": 2019
+    },
+    {
+        "title": "Mystic River",
+        "genre": "Crime",
+        "year": 2003
+    },
+    {
+        "title": "The Florida Project",
+        "genre": "Drama",
+        "year": 2017
+    },
+    {
+        "title": "Harry Potter and the Goblet of Fire",
+        "genre": "Fantasy",
+        "year": 2005
+    },
+    {
+        "title": "The Autopsy of Jane Doe",
+        "genre": "Horror",
+        "year": 2016
+    },
+    {
+        "title": "Hairspray",
+        "genre": "Musical",
+        "year": 2007
+    },
+    {
+        "title": "The Gift",
+        "genre": "Mystery",
+        "year": 2015
+    },
+    {
+        "title": "Crazy Rich Asians",
+        "genre": "Romance",
+        "year": 2018
+    },
+    {
+        "title": "Ad Astra",
+        "genre": "Sci-Fi",
+        "year": 2019
+    },
+    {
+        "title": "The Guilty",
+        "genre": "Thriller",
+        "year": 2018
+    },
+    {
+        "title": "Inglourious Basterds",
+        "genre": "War",
+        "year": 2009
+    },
+    {
+        "title": "The Searchers",
+        "genre": "Western",
+        "year": 1956
+    },
+    {
+        "title": "Won't You Be My Neighbor?",
+        "genre": "Documentary",
+        "year": 2018
+    },
+    {
+        "title": "Coach Carter",
+        "genre": "Sport",
+        "year": 2005
+    },
+    {
+        "title": "Casino Royale",
+        "genre": "Action",
+        "year": 2006
+    },
+    {
+        "title": "Pirates of the Caribbean: Dead Man's Chest",
+        "genre": "Adventure",
+        "year": 2006
+    },
+    {
+        "title": "Cars 2",
+        "genre": "Animation",
+        "year": 2011
+    },
+    {
+        "title": "Shaun of the Dead",
+        "genre": "Comedy",
+        "year": 2004
+    },
+    {
+        "title": "Collateral",
+        "genre": "Crime",
+        "year": 2004
+    },
+    {
+        "title": "A Beautiful Mind",
+        "genre": "Drama",
+        "year": 2001
+    },
+    {
+        "title": "Harry Potter and the Order of the Phoenix",
+        "genre": "Fantasy",
+        "year": 2007
+    },
+    {
+        "title": "The Host",
+        "genre": "Horror",
+        "year": 2006
+    },
+    {
+        "title": "Mamma Mia!",
+        "genre": "Musical",
+        "year": 2008
+    },
+    {
+        "title": "Oldboy",
+        "genre": "Mystery",
+        "year": 2003
+    },
+    {
+        "title": "Pride & Prejudice",
+        "genre": "Romance",
+        "year": 2005
+    },
+    {
+        "title": "Moon",
+        "genre": "Sci-Fi",
+        "year": 2009
+    },
+    {
+        "title": "The Ghost Writer",
+        "genre": "Thriller",
+        "year": 2010
+    },
+    {
+        "title": "War Horse",
+        "genre": "War",
+        "year": 2011
+    },
+    {
+        "title": "Rio Bravo",
+        "genre": "Western",
+        "year": 1959
+    },
+    {
+        "title": "An Inconvenient Truth",
+        "genre": "Documentary",
+        "year": 2006
+    },
+    {
+        "title": "Invincible",
+        "genre": "Sport",
+        "year": 2006
+    },
+    {
+        "title": "The Rock",
+        "genre": "Action",
+        "year": 1996
+    },
+    {
+        "title": "The Goonies",
+        "genre": "Adventure",
+        "year": 1985
+    },
+    {
+        "title": "The Lion King",
+        "genre": "Animation",
+        "year": 1994
+    },
+    {
+        "title": "Trading Places",
+        "genre": "Comedy",
+        "year": 1983
+    },
+    {
+        "title": "The Untouchables",
+        "genre": "Crime",
+        "year": 1987
+    },
+    {
+        "title": "Paris, Texas",
+        "genre": "Drama",
+        "year": 1984
+    },
+    {
+        "title": "Hook",
+        "genre": "Fantasy",
+        "year": 1991
+    },
+    {
+        "title": "The Thing",
+        "genre": "Horror",
+        "year": 1982
+    },
+    {
+        "title": "Fiddler on the Roof",
+        "genre": "Musical",
+        "year": 1971
+    },
+    {
+        "title": "The Game",
+        "genre": "Mystery",
+        "year": 1997
+    },
+    {
+        "title": "Say Anything...",
+        "genre": "Romance",
+        "year": 1989
+    },
+    {
+        "title": "The Terminator",
+        "genre": "Sci-Fi",
+        "year": 1984
+    },
+    {
+        "title": "The Hand That Rocks the Cradle",
+        "genre": "Thriller",
+        "year": 1992
+    },
+    {
+        "title": "Empire of the Sun",
+        "genre": "War",
+        "year": 1987
+    },
+    {
+        "title": "The Magnificent Seven",
+        "genre": "Western",
+        "year": 1960
+    },
+    {
+        "title": "Buena Vista Social Club",
+        "genre": "Documentary",
+        "year": 1999
+    },
+    {
+        "title": "A League of Their Own",
+        "genre": "Sport",
+        "year": 1992
+    },
+    {
+        "title": "The Fall Guy",
+        "genre": "Action",
+        "year": 2024
+    },
+    {
+        "title": "Hunt for the Wilderpeople",
+        "genre": "Adventure",
+        "year": 2016
+    },
+    {
+        "title": "Moana 2",
+        "genre": "Animation",
+        "year": 2024
+    },
+    {
+        "title": "The Producers",
+        "genre": "Comedy",
+        "year": 1967
+    },
+    {
+        "title": "Rififi",
+        "genre": "Crime",
+        "year": 1955
+    },
+    {
+        "title": "Sunset Boulevard",
+        "genre": "Drama",
+        "year": 1950
+    },
+    {
+        "title": "Willy Wonka & the Chocolate Factory",
+        "genre": "Fantasy",
+        "year": 1971
+    },
+    {
+        "title": "The Invisible Man",
+        "genre": "Horror",
+        "year": 1933
+    },
+    {
+        "title": "Cabaret",
+        "genre": "Musical",
+        "year": 1972
+    },
+    {
+        "title": "Charade",
+        "genre": "Mystery",
+        "year": 1963
+    },
+    {
+        "title": "Breakfast at Tiffany's",
+        "genre": "Romance",
+        "year": 1961
+    },
+    {
+        "title": "2001: A Space Odyssey",
+        "genre": "Sci-Fi",
+        "year": 1968
+    },
+    {
+        "title": "Cape Fear",
+        "genre": "Thriller",
+        "year": 1962
+    },
+    {
+        "title": "The Bridge on the River Kwai",
+        "genre": "War",
+        "year": 1957
+    },
+    {
+        "title": "A Fistful of Dollars",
+        "genre": "Western",
+        "year": 1964
+    },
+    {
+        "title": "Gimme Shelter",
+        "genre": "Documentary",
+        "year": 1970
+    },
+    {
+        "title": "The Beautiful Game",
+        "genre": "Sport",
+        "year": 2024
+    },
+    {
+        "title": "Furiosa: A Mad Max Saga",
+        "genre": "Action",
+        "year": 2024
+    },
+    {
+        "title": "Pirates of the Caribbean: At World's End",
+        "genre": "Adventure",
+        "year": 2007
+    },
+    {
+        "title": "Zootopia 2",
+        "genre": "Animation",
+        "year": 2025
+    },
+    {
+        "title": "The Holdovers",
+        "genre": "Comedy",
+        "year": 2023
+    },
+    {
+        "title": "A History of Violence",
+        "genre": "Crime",
+        "year": 2005
+    },
+    {
+        "title": "Aftersun",
+        "genre": "Drama",
+        "year": 2022
+    },
+    {
+        "title": "Beetlejuice Beetlejuice",
+        "genre": "Fantasy",
+        "year": 2024
+    },
+    {
+        "title": "Barbarian",
+        "genre": "Horror",
+        "year": 2022
+    },
+    {
+        "title": "Better Man",
+        "genre": "Musical",
+        "year": 2024
+    },
+    {
+        "title": "Missing",
+        "genre": "Mystery",
+        "year": 2023
+    },
+    {
+        "title": "Challengers",
+        "genre": "Romance",
+        "year": 2024
+    },
+    {
+        "title": "Kingdom of the Planet of the Apes",
+        "genre": "Sci-Fi",
+        "year": 2024
+    },
+    {
+        "title": "Civil War",
+        "genre": "Thriller",
+        "year": 2024
+    },
+    {
+        "title": "Glory",
+        "genre": "War",
+        "year": 1989
+    },
+    {
+        "title": "For a Few Dollars More",
+        "genre": "Western",
+        "year": 1965
+    },
+    {
+        "title": "The Deepest Breath",
+        "genre": "Documentary",
+        "year": 2023
+    },
+    {
+        "title": "The Blind Side",
+        "genre": "Sport",
+        "year": 2009
+    },
+    {
+        "title": "Spider-Man: Far From Home",
+        "genre": "Action",
+        "year": 2019
+    },
+    {
+        "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+        "genre": "Adventure",
+        "year": 2005
+    },
+    {
+        "title": "The Good Dinosaur",
+        "genre": "Animation",
+        "year": 2015
+    },
+    {
+        "title": "Anchorman: The Legend of Ron Burgundy",
+        "genre": "Comedy",
+        "year": 2004
+    },
+    {
+        "title": "Eastern Promises",
+        "genre": "Crime",
+        "year": 2007
+    },
+    {
+        "title": "Three Billboards Outside Ebbing, Missouri",
+        "genre": "Drama",
+        "year": 2017
+    },
+    {
+        "title": "Harry Potter and the Half-Blood Prince",
+        "genre": "Fantasy",
+        "year": 2009
+    },
+    {
+        "title": "Us",
+        "genre": "Horror",
+        "year": 2019
+    },
+    {
+        "title": "Les Mis\u00e9rables",
+        "genre": "Musical",
+        "year": 2012
+    },
+    {
+        "title": "The Machinist",
+        "genre": "Mystery",
+        "year": 2004
+    },
+    {
+        "title": "Portrait of a Lady on Fire",
+        "genre": "Romance",
+        "year": 2019
+    },
+    {
+        "title": "The Hunger Games: Mockingjay - Part 2",
+        "genre": "Sci-Fi",
+        "year": 2015
+    },
+    {
+        "title": "Uncut Gems",
+        "genre": "Thriller",
+        "year": 2019
+    },
+    {
+        "title": "Schindler's List",
+        "genre": "War",
+        "year": 1993
+    },
+    {
+        "title": "The Good, the Bad and the Ugly",
+        "genre": "Western",
+        "year": 1966
+    },
+    {
+        "title": "Free Solo",
+        "genre": "Documentary",
+        "year": 2018
+    },
+    {
+        "title": "The Fighter",
+        "genre": "Sport",
+        "year": 2010
+    },
+    {
+        "title": "Skyfall",
+        "genre": "Action",
+        "year": 2012
+    },
+    {
+        "title": "National Treasure",
+        "genre": "Adventure",
+        "year": 2004
+    },
+    {
+        "title": "Brave",
+        "genre": "Animation",
+        "year": 2012
+    },
+    {
+        "title": "Mean Girls",
+        "genre": "Comedy",
+        "year": 2004
+    },
+    {
+        "title": "American Gangster",
+        "genre": "Crime",
+        "year": 2007
+    },
+    {
+        "title": "The Pianist",
+        "genre": "Drama",
+        "year": 2002
+    },
+    {
+        "title": "Harry Potter and the Deathly Hallows: Part 1",
+        "genre": "Fantasy",
+        "year": 2010
+    },
+    {
+        "title": "REC",
+        "genre": "Horror",
+        "year": 2007
+    },
+    {
+        "title": "Into the Woods",
+        "genre": "Musical",
+        "year": 2014
+    },
+    {
+        "title": "The Illusionist",
+        "genre": "Mystery",
+        "year": 2006
+    },
+    {
+        "title": "The Holiday",
+        "genre": "Romance",
+        "year": 2006
+    },
+    {
+        "title": "District 9",
+        "genre": "Sci-Fi",
+        "year": 2009
+    },
+    {
+        "title": "Contagion",
+        "genre": "Thriller",
+        "year": 2011
+    },
+    {
+        "title": "The Thin Red Line",
+        "genre": "War",
+        "year": 1998
+    },
+    {
+        "title": "Once Upon a Time in the West",
+        "genre": "Western",
+        "year": 1968
+    },
+    {
+        "title": "Man on Wire",
+        "genre": "Documentary",
+        "year": 2008
+    },
+    {
+        "title": "Moneyball",
+        "genre": "Sport",
+        "year": 2011
+    },
+    {
+        "title": "Con Air",
+        "genre": "Action",
+        "year": 1997
+    },
+    {
+        "title": "The Princess Bride",
+        "genre": "Adventure",
+        "year": 1987
+    },
+    {
+        "title": "Aladdin",
+        "genre": "Animation",
+        "year": 1992
+    },
+    {
+        "title": "Ghostbusters",
+        "genre": "Comedy",
+        "year": 1984
+    },
+    {
+        "title": "Miller's Crossing",
+        "genre": "Crime",
+        "year": 1990
+    },
+    {
+        "title": "The Color Purple",
+        "genre": "Drama",
+        "year": 1985
+    }
+]
