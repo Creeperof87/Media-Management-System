@@ -22,14 +22,15 @@ class MediaVault(tk.Tk):
         
         frame = ttk.Frame(self)
         frame.pack(expand=True)
+        allfont = "Courier New"
         
-        tk.Label(frame, text="MediaVault", font=("Courier", 64, "bold"), fg="#EDEDED").pack(pady=20)
-        tk.Label(frame, text="Movie and Game Collection Manager", font=("Helvetica", 24, "bold"), fg="#B5B5BF").pack(pady=20)
+        tk.Label(frame, text="MediaVault", font=(allfont, 64, "bold"), fg="#EDEDED", bg="#1E1E1E").pack(pady=20)
+        tk.Label(frame, text="Movie and Game Collection Manager", font=("Helvetica", 24, "bold"), fg="#B5B5BF", bg="#1E1E1E").pack(pady=20)
         def menu_button(text, command, color):
             button = tk.Label(
                 frame,
                 text=text,
-                font=("Menlo", 16, "bold"),
+                font=(allfont, 18, "bold"),
                 bg=color,
                 fg="white",
                 width=25,
@@ -69,6 +70,7 @@ class MediaVault(tk.Tk):
     def theme(self):
         style = ttk.Style(self)
         style.theme_use("clam")
+        allfont = "Courier New"
 
         background = "#1E1E1E"
         surface = "#292933"
@@ -88,7 +90,7 @@ class MediaVault(tk.Tk):
             "TLabel",
             background=background,
             foreground=text,
-            font=("Menlo", 12)
+            font=(allfont, 12)
         )
 
         # buttons
@@ -97,7 +99,7 @@ class MediaVault(tk.Tk):
             background=surface,
             foreground=text,
             padding=(12, 8),
-            font=("Menlo", 11)
+            font=(allfont, 11)
         )
 
         style.map(
@@ -120,7 +122,7 @@ class MediaVault(tk.Tk):
             background=surface,
             foreground=text,
             padding=(20, 10),
-            font=("Menlo", 11)
+            font=(allfont, 11)
         )
 
         style.map(
@@ -137,7 +139,7 @@ class MediaVault(tk.Tk):
             fieldbackground=surface, #incase there is empty space in the search reulsts
             foreground=text,
             rowheight=30,
-            font=("Menlo", 11)
+            font=(allfont, 11)
         )
 
         #headings such as title, genre, year
@@ -145,7 +147,7 @@ class MediaVault(tk.Tk):
             "Treeview.Heading",
             background="#383848",
             foreground=text,
-            font=("Menlo", 11, "bold")
+            font=(allfont, 11, "bold")
         )
         # this literally only exists to stop the headings from turning white and illegible
         style.map(

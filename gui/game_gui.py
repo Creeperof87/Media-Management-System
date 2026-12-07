@@ -414,6 +414,7 @@ class GameGUI(ttk.Frame):
             window = tk.Toplevel(self)
             window.title(f"Review for {name}")
             window.geometry("530x320")
+            window.configure(bg="#1E1E1E")
             
             ttk.Label(window, text=f"Your review for {name} ({platform.lstrip()})").pack(pady=10)
             

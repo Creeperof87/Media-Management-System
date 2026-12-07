@@ -169,6 +169,7 @@ class MovieGUI(ttk.Frame):
         window = tk.Toplevel(self)
         window.title("Add Custom Movie")
         window.geometry("400x300")
+        window.configure(bg="#1E1E1E")
         
         ttk.Label(window, text="Title:").pack(pady=5)
         title_entry = ttk.Entry(window, width=30)
@@ -383,6 +384,7 @@ class MovieGUI(ttk.Frame):
         window = tk.Toplevel(self)
         window.title(f"Review for {title}")
         window.geometry("400x300")
+        window.configure(bg="#1E1E1E")
         
         ttk.Label(window, text=f"Your review for {title}").pack(pady=10)
         
