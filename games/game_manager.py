@@ -261,3 +261,24 @@ class GameManager:
             )
 
         return self.completedlist.get_games()
+    
+    def modify_completed_review(self, name, platform, review):
+            if not isinstance(review, str):
+                return False
+            
+            original_games = [game.copy() for game in self.completedlist.get_games()]
+            modified = self.completedlist.modify_game(name, platform, "review", review)
+            
+            if not modified:
+                return False
+            
+            saved = save_collection(self.completedlist, COMPLETED_FILE)
+            
+            if not saved:
+                self.completedlist = LinkedList()
+                
+                for game in original_games:
+                    self.completedlist.add_game(game)
+                    
+                return False
+            return True
