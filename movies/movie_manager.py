@@ -3,7 +3,7 @@ import math
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 from .movie_linked_list import LinkedList
-from .movie_database import load_movies, create_dictionary, find_movies, exact_search
+from .movie_database import load_movies, create_dictionary, find_movies, exact_search, add_movie, save_movies, MOVIE_FILE
 
 DATA_FOLDER = Path(__file__).resolve().parent.parent/"data"
 WATCHLIST_FILE = DATA_FOLDER/"watchlist.json"
@@ -67,6 +67,65 @@ class MovieManager:
     def search_movies(self, title):
         results = find_movies(self.movie_database, title)
         return results
+    
+    def add_custom_movie(self, title, genre, year):
+        title = title.strip()
+        genre = genre.strip()
+        
+        if not title or not genre:
+            return False
+        
+        if not type(year) is int:
+            return False
+        
+        movie = {"title": title, "genre": genre, "year": year}
+        added = add_movie(self.movie_database, movie)
+        
+        if not added:
+            return False
+        
+        saved = save_movies(self.movie_database, MOVIE_FILE)
+        
+        if not saved:
+            del self.movie_database[title.lower()]
+            return False
+        return True
+    
+    def delete_movie(self, title):
+        key = title.lower().strip()
+        
+        if key not in self.movie_database:
+            return False
+        
+        #backups
+        original_database =self.movie_database.copy()
+        original_watchlist = self.watchlist.get_movies()
+        original_viewedlist =self.viewedlist.get_movies()
+        
+        del self.movie_database[key]
+        
+        self.watchlist.remove_movie(title)
+        self.viewedlist.remove_movie(title)
+        
+        saved_database = save_movies(self.movie_database, MOVIE_FILE)
+        saved_watchlist = save_collection(self.watchlist, WATCHLIST_FILE)
+        saved_viewedlist = save_collection(self.viewedlist, VIEWED_FILE)
+        
+        if not (saved_database and saved_watchlist and saved_viewedlist):
+            # restore backups
+            self.movie_database = original_database
+            self.watchlist = LinkedList()
+            self.viewedlist = LinkedList()
+            
+            for movie in original_watchlist:
+                self.watchlist.add_movie(movie)
+            
+            for movie in original_viewedlist:
+                self.viewedlist.add_movie(movie)
+            
+            return False
+        
+        return True
     
     def add_to_watchlist(self, title, position=None):
         movie = exact_search(self.movie_database, title)
@@ -229,3 +288,24 @@ class MovieManager:
             return self.viewedlist.get_sorted_movies(sort_by, ascending)
         
         return self.viewedlist.get_movies()
+    
+    def modify_viewed_review(self, title, review):
+        if not isinstance(review, str):
+            return False
+        
+        original_movies = [movie.copy() for movie in self.viewedlist.get_movies()]
+        modified = self.viewedlist.modify_movie(title, "review", review)
+        
+        if not modified:
+            return False
+        
+        saved = save_collection(self.viewedlist, VIEWED_FILE)
+        
+        if not saved:
+            self.viewedlist = LinkedList()
+            
+            for movie in original_movies:
+                self.viewedlist.add_movie(movie)
+                
+            return False
+        return True
