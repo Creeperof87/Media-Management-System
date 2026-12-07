@@ -202,7 +202,7 @@ class MovieGUI(tk.Tk):
                 messagebox.showerror("Error", "Failed to add the movie. Please try again.", parent=window)
                 
         ttk.Button(window, text="Save Movie", command=save_custom_movie).pack(pady=15)
-                
+     #           
     def delete_movie(self):
         title = self.selected_title(self.search_table)
         
