@@ -2,10 +2,11 @@ import json
 import math
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
+from project_paths import DATA_FOLDER
 from .movie_linked_list import LinkedList
 from .movie_database import load_movies, create_dictionary, find_movies, exact_search, add_movie, save_movies, MOVIE_FILE
 
-DATA_FOLDER = Path(__file__).resolve().parent.parent/"data"
+#DATA_FOLDER = Path(__file__).resolve().parent.parent/"data"
 WATCHLIST_FILE = DATA_FOLDER/"watchlist.json"
 VIEWED_FILE = DATA_FOLDER/"viewedlist.json"
 

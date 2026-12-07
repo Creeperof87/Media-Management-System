@@ -2,10 +2,11 @@ import json
 import math
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
+from project_paths import DATA_FOLDER
 from .game_linked_list import LinkedList
 from .game_database import load_games, create_dictionary, find_games, exact_search
 
-DATA_FOLDER = Path(__file__).resolve().parent.parent / "data"
+#DATA_FOLDER = Path(__file__).resolve().parent.parent / "data"
 BACKLOG_FILE = DATA_FOLDER / "backlog.json"
 COMPLETED_FILE = DATA_FOLDER / "completed_games.json"
 

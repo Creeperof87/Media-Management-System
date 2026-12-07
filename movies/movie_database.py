@@ -1,7 +1,8 @@
 import json
 from pathlib import Path
+from project_paths import DATA_FOLDER
 
-MOVIE_FILE = Path(__file__).resolve().parent.parent/"data"/"movies.json"
+MOVIE_FILE = DATA_FOLDER / "movies.json"
 
 def load_movies(path=MOVIE_FILE):
     try:

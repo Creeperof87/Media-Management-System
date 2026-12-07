@@ -168,7 +168,7 @@ class MovieGUI(ttk.Frame):
     def add_custom_movie(self):
         window = tk.Toplevel(self)
         window.title("Add Custom Movie")
-        window.geometry("350x250")
+        window.geometry("400x300")
         
         ttk.Label(window, text="Title:").pack(pady=5)
         title_entry = ttk.Entry(window, width=30)
