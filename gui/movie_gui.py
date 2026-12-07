@@ -7,8 +7,8 @@ class MovieGUI(tk.Tk):
     def __init__(self):
         super().__init__()
         self.title("MediaVault")
-        self.geometry("600x400")
-        self.minsize(750, 450)
+        self.geometry("1100x600")
+        self.minsize(900, 500)
         self.manager = MovieManager()
         #self.search_results = list(self.manager.movie_database.values())
         #self.search_page = 0
@@ -95,6 +95,8 @@ class MovieGUI(tk.Tk):
         self.search_table = self.create_table(self.search_tab, ("title", "genre", "year"))
         ttk.Button(self.search_tab, text="Add to Watchlist", command=self.add_to_watchlist).pack(side="left", padx=10, pady=10)
         ttk.Button(self.search_tab, text="Add to Viewed List", command=self.add_to_viewed).pack(side="left", padx=10, pady=10)
+        ttk.Button(self.search_tab, text="Add Custom Movie", command=self.add_custom_movie).pack(side="left", padx=10, pady=10)
+        ttk.Button(self.search_tab, text="Delete Movie", command=self.delete_movie).pack(side="left", padx=10, pady=10)
         
         #page_frame = ttk.Frame(self.search_tab)
         #page_frame.pack(pady=10)
@@ -156,6 +158,69 @@ class MovieGUI(tk.Tk):
                 messagebox.showinfo("Success", f"'{title}' added to viewed list.")
             else:
                 messagebox.showwarning("Failed", "Movie could not be saved.")
+            
+    def add_custom_movie(self):
+        window = tk.Toplevel(self)
+        window.title("Add Custom Movie")
+        window.geometry("350x250")
+        
+        ttk.Label(window, text="Title:").pack(pady=5)
+        title_entry = ttk.Entry(window, width=30)
+        title_entry.pack()
+        
+        ttk.Label(window, text="Genre:").pack(pady=5)
+        genre_entry = ttk.Entry(window, width=30)
+        genre_entry.pack()
+                
+        ttk.Label(window, text="Release Year:").pack(pady=5)
+        year_entry = ttk.Entry(window, width=30)
+        year_entry.pack()
+        
+        def save_custom_movie():
+            title = title_entry.get().strip()
+            genre = genre_entry.get().strip()
+            year_text = year_entry.get().strip()
+            
+            if not title or not genre:
+                messagebox.showwarning("Invalid Input", "Title and Genre cannot be empty.", parent=window)
+                return
+            
+            try:
+                year = int(year_text)
+            except ValueError:
+                messagebox.showwarning("Invalid Input", "Year must be a valid integer.", parent=window)
+                return
+            
+            if self.manager.movie_database.get(title.lower()):
+                messagebox.showwarning("Duplicate Movie", "This movie already exists in the database.", parent=window)
+                return
+            if self.manager.add_custom_movie(title, genre, year):
+                self.search_movies()
+                messagebox.showinfo("Success", f"{title} was added to the movie database.", parent=window)
+                window.destroy()
+            else:
+                messagebox.showerror("Error", "Failed to add the movie. Please try again.", parent=window)
+                
+        ttk.Button(window, text="Save Movie", command=save_custom_movie).pack(pady=15)
+                
+    def delete_movie(self):
+        title = self.selected_title(self.search_table)
+        
+        if title is None:
+            return 
+        
+        confirmed = messagebox.askyesno("Delete Movie", f"Are you sure you want to delete {title} from the database?\nThis will also remove it from your Watchlist and Viewed List.")
+        
+        if not confirmed:
+            return
+        
+        if self.manager.delete_movie(title):
+            self.search_movies()
+            self.refresh_watchlist()
+            self.refresh_viewed()
+            messagebox.showinfo("Success", f"{title} was deleted from the database.")
+        else:
+            messagebox.showerror("Error", "Failed to delete the movie.")
             
     def build_watchlist_tab(self):
         frame = ttk.Frame(self.watchlist_tab)
@@ -254,12 +319,14 @@ class MovieGUI(tk.Tk):
         self.viewed_direction.pack(side="left", padx=5)
         
         ttk.Button(frame, text="Sort", command=self.refresh_viewed).pack(side="left", padx=5)
-        self.viewed_table = self.create_table(self.viewed_tab, ("title", "genre", "year", "rating"))
+        self.viewed_table = self.create_table(self.viewed_tab, ("title", "genre", "year", "rating", "review"))
+        self.viewed_table.column("review", width=250, anchor="w")
         
         buttons = ttk.Frame(self.viewed_tab)
         buttons.pack(pady=10)
         
         ttk.Button(buttons, text="Change Rating", command=self.change_viewed_rating).pack(side="left", padx=5)
+        ttk.Button(buttons, text="Write/Edit Review", command=self.edit_viewed_review).pack(side="left", padx=5)
         ttk.Button(buttons, text="Remove Movie", command=self.remove_viewed_movie).pack(side="left", padx=5)
         
     def refresh_viewed(self):
@@ -288,6 +355,43 @@ class MovieGUI(tk.Tk):
         else:
             messagebox.showwarning("Error", "Unable to update movie rating.")
             
+    def edit_viewed_review(self):
+        title = self.selected_title(self.viewed_table)
+        
+        if title is None:
+            return
+        
+        # finding movie and review
+        movie = next((movie for movie in self.manager.get_viewed() if movie ["title"] == title), None)
+        
+        if movie is None:
+            return
+        
+        # window
+        window = tk.Toplevel(self)
+        window.title(f"Review for {title}")
+        window.geometry("400x300")
+        
+        ttk.Label(window, text=f"Your review for {title}").pack(pady=10)
+        
+        review_box = tk.Text(window, wrap="word", height=10)
+        review_box.pack(fill="both", expand=True, padx=15, pady=5)
+        review_box.insert("1.0", movie.get("review", ""))
+        
+        def save_review():
+            review = review_box.get("1.0", "end-1c").strip()
+            
+            if self.manager.modify_viewed_review(title, review):
+                self.refresh_viewed()
+                messagebox.showinfo("Success", "Review saved successfully.", parent=window)
+                window.destroy()
+            else:
+                messagebox.showerror("Error", "Unable to save review.", parent=window)
+                
+        ttk.Button(window, text="Save Review", command=save_review).pack(pady=10)
+                
+        
+        
     def remove_viewed_movie(self):
         title = self.selected_title(self.viewed_table)
             
