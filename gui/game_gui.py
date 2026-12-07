@@ -3,12 +3,12 @@ from tkinter import ttk, messagebox, simpledialog
 from games.game_manager import GameManager
 
 
-class GameGUI(tk.Tk):
-    def __init__(self):
-        super().__init__()
-        self.title("MediaVault - Game Library")
-        self.geometry("900x500")
-        self.minsize(750, 450)
+class GameGUI(ttk.Frame):
+    def __init__(self, parent, back_command):
+        super().__init__(parent)
+        #self.title("MediaVault - Game Library")
+        #self.geometry("900x500")
+        #self.minsize(750, 450)
         self.manager = GameManager()
 
         # Tabs
@@ -30,6 +30,9 @@ class GameGUI(tk.Tk):
         self.refresh_backlog()
         self.refresh_completed()
         self.search_games()
+        
+        # back
+        ttk.Button(self, text="Back to Main Menu", command=back_command).pack(pady=10)
 
     # Table functions
     def create_table(self, parent, columns):
@@ -343,8 +346,9 @@ class GameGUI(tk.Tk):
 
         self.completed_table = self.create_table(
             self.completed_tab,
-            ("name", "platform", "release_date", "rating")
+            ("name", "platform", "release_date", "rating", "review")
         )
+        self.completed_table.column("review", width=250, anchor="w")
 
         buttons = ttk.Frame(self.completed_tab)
         buttons.pack(pady=10)
@@ -354,6 +358,8 @@ class GameGUI(tk.Tk):
             command=self.change_completed_rating
         ).pack(side="left", padx=5)
 
+        ttk.Button(buttons, text="Write/Edit Review", command=self.edit_completed_review).pack(side="left", padx=5)
+        
         ttk.Button(
             buttons, text="Remove Game",
             command=self.remove_completed_game
@@ -389,7 +395,44 @@ class GameGUI(tk.Tk):
             messagebox.showwarning(
                 "Error", "Unable to update game rating."
             )
+            
+    def edit_completed_review(self):
+            selected = self.selected_game(self.completed_table)
 
+            if selected is None:
+                return
+
+            name, platform = selected
+
+            # finding game and review
+            game = next((game for game in self.manager.get_completed() if game ["name"].lower().strip() == name.lower().strip() and game["platform"].lower().strip() == platform.lower().strip()), None)
+
+            if game is None:
+                return
+            
+            # window
+            window = tk.Toplevel(self)
+            window.title(f"Review for {name}")
+            window.geometry("530x320")
+            
+            ttk.Label(window, text=f"Your review for {name} ({platform.lstrip()})").pack(pady=10)
+            
+            review_box = tk.Text(window, wrap="word", height=10)
+            review_box.pack(fill="both", expand=True, padx=15, pady=5)
+            review_box.insert("1.0", game.get("review", ""))
+            
+            def save_review():
+                review = review_box.get("1.0", "end-1c").strip()
+                
+                if self.manager.modify_completed_review(name, platform, review):
+                    self.refresh_completed()
+                    messagebox.showinfo("Success", "Review saved successfully.", parent=window)
+                    window.destroy()
+                else:
+                    messagebox.showerror("Error", "Unable to save review.", parent=window)
+                    
+            ttk.Button(window, text="Save Review", command=save_review).pack(pady=10)
+            
     def remove_completed_game(self):
         selected = self.selected_game(self.completed_table)
 
@@ -414,6 +457,4 @@ class GameGUI(tk.Tk):
             )
 
 
-if __name__ == "__main__":
-    app = GameGUI()
-    app.mainloop()
+

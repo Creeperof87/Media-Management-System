@@ -3,16 +3,10 @@ import tkinter as tk
 from tkinter import ttk, messagebox, simpledialog
 from movies.movie_manager import MovieManager, round_rating
 
-class MovieGUI(tk.Tk):
-    def __init__(self):
-        super().__init__()
-        self.title("MediaVault")
-        self.geometry("1100x600")
-        self.minsize(900, 500)
+class MovieGUI(ttk.Frame):
+    def __init__(self, parent, back_command):
+        super().__init__(parent)
         self.manager = MovieManager()
-        #self.search_results = list(self.manager.movie_database.values())
-        #self.search_page = 0
-        #self.page_size = 10
         
         # tabs
         self.tabs = ttk.Notebook(self)
@@ -34,6 +28,9 @@ class MovieGUI(tk.Tk):
         self.refresh_viewed()
         self.search_movies()
         #self.display_search_page()
+        
+        #back button
+        ttk.Button(self, text="Back to Main Menu", command=back_command).pack(pady=10)
         
         # table functions
     def create_table(self, parent, columns):
@@ -90,6 +87,7 @@ class MovieGUI(tk.Tk):
         
         self.search_entry = ttk.Entry(frame)
         self.search_entry.pack(side="left", fill="x", expand=True)
+        self.search_entry.bind("<Return>", lambda event: self.search_movies())
         
         ttk.Button(frame, text="Search", command=self.search_movies).pack(side="left", padx=5)
         self.search_table = self.create_table(self.search_tab, ("title", "genre", "year"))
@@ -98,28 +96,36 @@ class MovieGUI(tk.Tk):
         ttk.Button(self.search_tab, text="Add Custom Movie", command=self.add_custom_movie).pack(side="left", padx=10, pady=10)
         ttk.Button(self.search_tab, text="Delete Movie", command=self.delete_movie).pack(side="left", padx=10, pady=10)
         
-        #page_frame = ttk.Frame(self.search_tab)
-        #page_frame.pack(pady=10)
+        genres = sorted({movie["genre"] for movie in self.manager.movie_database.values()}, key=str.casefold)
+        self.genre_filter = ttk.Combobox(frame, values=["All Genres"] + genres, state="readonly", width=15)
+        self.genre_filter.set("All Genres")
+        self.genre_filter.pack(side="left", padx=5)
+        self.genre_filter.bind("<<ComboboxSelected>>", lambda event: self.search_movies())
         
-        #ttk.Button(page_frame, text="Previous", command=lambda: self.change_search_page(-1)).pack(side="left", padx=5)
+    def refresh_genres(self):
+        genres = sorted({movie["genre"] for movie in self.manager.movie_database.values()}, key=str.casefold)
+        current_genre = self.genre_filter.get()
+        self.genre_filter["values"] = ["All Genres"] + genres
         
-        #self.page_label = ttk.Label(page_frame, text="")
-        #self.page_label.pack(side="left", padx=10)
-        
-        #ttk.Button(page_frame, text="Next", command=lambda: self.change_search_page(1)).pack(side="left", padx=5)
+        if current_genre not in genres:
+            self.genre_filter.set("All Genres")
         
     def search_movies(self):
         title = self.search_entry.get().strip()
-        #results = self.manager.search_movies(title)
-        #self.fill_table(self.search_table, results)
+        genre = self.genre_filter.get()
+        
         if title:
             movies = self.manager.search_movies(title)
         else:
             movies = list(self.manager.movie_database.values())
             
+        if genre != "All Genres":
+            movies = [movie for movie in movies if movie["genre"].casefold() == genre.casefold()]
+        
+        #print("Database contains hi2:", "hi2" in self.manager.movie_database)
+        #print("Search results:", movies)
         self.fill_table(self.search_table, movies)
-        #self.search_page = 0
-        #self.display_search_results()
+        
         
     def add_to_watchlist(self):
         title = self.selected_title(self.search_table)
@@ -195,6 +201,9 @@ class MovieGUI(tk.Tk):
                 messagebox.showwarning("Duplicate Movie", "This movie already exists in the database.", parent=window)
                 return
             if self.manager.add_custom_movie(title, genre, year):
+                self.refresh_genres()
+                self.genre_filter.set("All Genres")
+                self.search_entry.delete(0, tk.END)
                 self.search_movies()
                 messagebox.showinfo("Success", f"{title} was added to the movie database.", parent=window)
                 window.destroy()
@@ -202,6 +211,7 @@ class MovieGUI(tk.Tk):
                 messagebox.showerror("Error", "Failed to add the movie. Please try again.", parent=window)
                 
         ttk.Button(window, text="Save Movie", command=save_custom_movie).pack(pady=15)
+        
      #           
     def delete_movie(self):
         title = self.selected_title(self.search_table)
@@ -221,6 +231,8 @@ class MovieGUI(tk.Tk):
             messagebox.showinfo("Success", f"{title} was deleted from the database.")
         else:
             messagebox.showerror("Error", "Failed to delete the movie.")
+        self.refresh_genres()
+        self.search_movies()
             
     def build_watchlist_tab(self):
         frame = ttk.Frame(self.watchlist_tab)
@@ -408,6 +420,3 @@ class MovieGUI(tk.Tk):
         else:
             messagebox.showerror("Error", "Unable to remove movie.")
             
-if __name__ == "__main__":
-    app = MovieGUI()
-    app.mainloop()
