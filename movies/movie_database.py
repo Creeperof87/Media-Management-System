@@ -18,7 +18,7 @@ def load_movies(path=MOVIE_FILE):
 def create_dictionary(movies):
     movie_database = {}
     for movie in movies:
-        movie_database[movie["title"].lower()] = movie
+        movie_database[movie["title"].lower().strip()] = movie
     return movie_database
 
 def exact_search(movie_database, title):
@@ -35,12 +35,12 @@ def partial_search(movie_database, title):
     return results
 
 def find_movies(movie_database, title):
-    result = exact_search(movie_database, title)
-    
-    if result is not None:
+    #result = exact_search(movie_database, title)
+    return partial_search(movie_database, title)
+    """if result is not None:
         return [result]
     else:
-        return partial_search(movie_database, title)
+        return partial_search(movie_database, title)"""
 
 def add_movie(movie_database, movie):
     title = movie["title"].lower().strip()
