@@ -29,7 +29,7 @@ class LinkedList:
             and game["platform"].lower().strip() == platform.lower().strip()
         )
 
-    # --- Get all games as a standard Python list ---
+    # Get all games as a standard Python list
     def get_games(self):
         """
         Walks linked list, returns regular list containing all game dictionaries
@@ -44,14 +44,13 @@ class LinkedList:
 
         return games
 
-    # Test ASAP, Not sure If I can include this function without breaking the code
-    # Add, Remove, Modify, Move, Sort, and Search Games
-    #def add_game(self, game):
-    """        
-        Adds a new game to the end of the linked list.
-        
-        new_node = Node(game)
 
+    # Add, Remove, Modify, Move, Sort, and Search Games
+    def add_game(self, game):
+        """        
+        Adds a new game to the end of the linked list.
+        """
+        new_node = Node(game)
         if self.head is None:
             self.head = new_node
             return
@@ -59,9 +58,8 @@ class LinkedList:
         current = self.head
         while current.next is not None:
             current = current.next
-
         current.next = new_node
-    """
+
 
     # Remove specific game from list
     def remove_game(self, name, platform):
